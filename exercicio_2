@@ -1,0 +1,12 @@
+a) Que o programa de erro, por conta da operação com váriaveis de tipos diferentes inconpativeis
+b) O 100 é um int e o "10" um conjunto de char
+c)
+error: invalid operands to binary - (have ‘int’ and ‘char *’)
+    3 |     printf("Soma = %d\n", 100-"10");
+      |                              ^
+      |                              |
+      |                              char *
+
+Build finished with error(s).
+
+A mensagem de erro indica que a operação é invalida por ser uma subtração entre váriaveis diferentes, entre um int e um char, então é como você estivesse subtraindo "oi" de 100 por exemplo.
