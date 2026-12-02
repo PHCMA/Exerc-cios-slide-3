@@ -1,0 +1,2 @@
+a) São as formas que um dado pode possuir, seja um número inteiro(int), decimal(float e double), mensagem(string), verdadeiro ou falso(boolean), caracter(char), ect.
+b) Os tipos de dados servem para armazenar apenas a quantia necessária de espaço na memória para tal dado, otimizando o código.
