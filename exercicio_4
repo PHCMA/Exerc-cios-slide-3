@@ -1,0 +1,6 @@
+a) A tipagem estática é quando o programa verifica os tipos das váriaveis antes de rodar o programa, enquanto a dinamica faz isso durante a execução do programa
+b) Em tipagem estática tem C e C++ por exemplo, enquanto na dinamica tem python.
+c) A estática é mais rápida por quê ela checa apenas uma vez os tipos de váriaveis, enquanto a dinâmica faz isso varias vezes por váriaveis durante a execução,
+já que nela, você não declara as variaveis previamente, tendo que checar o tipo delas toda vez que for fazer uma operação com ela. Por exemplo, em C você define
+A e B como inteiros, então toda vez que for ter uma operação entre eles, o programa irá contar ele como inteiro, já no python, toda vez que houver uma operação com 
+A e B, será testado o tipo das duas para ver se estão certos. 
